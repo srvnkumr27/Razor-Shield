@@ -1,0 +1,66 @@
+{
+  "validation": {
+    "average_precision": 0.12540439640338616,
+    "roc_auc": 0.7504767213887751,
+    "selected_threshold": 0.07,
+    "metrics": {
+      "threshold": 0.07,
+      "precision": 0.17118569544188772,
+      "recall": 0.38395792241946086,
+      "f1": 0.23679675620881907,
+      "fp": 5655,
+      "fn": 1874,
+      "tn": 79884,
+      "tp": 1168,
+      "fp_rate": 0.06611019534948971,
+      "false_positive_cost_units": 5655,
+      "false_negative_cost_units": 18740,
+      "total_error_cost_units": 24395,
+      "flag_rate": 0.07702554723924995
+    }
+  },
+  "test": {
+    "average_precision": 0.12713320800344038,
+    "roc_auc": 0.747252613595459,
+    "metrics": {
+      "threshold": 0.07,
+      "precision": 0.1760737885462555,
+      "recall": 0.41485566007135904,
+      "f1": 0.24722141683579782,
+      "fp": 5985,
+      "fn": 1804,
+      "tn": 79513,
+      "tp": 1279,
+      "fp_rate": 0.07000163746520387,
+      "false_positive_cost_units": 5985,
+      "false_negative_cost_units": 18040,
+      "total_error_cost_units": 24025,
+      "flag_rate": 0.08200404149874127
+    }
+  },
+  "cost_assumption": {
+    "false_negative_cost": 10.0,
+    "false_positive_cost": 1.0,
+    "note": "Illustrative units for demo threshold selection; calibrate with real merchant loss data."
+  },
+  "rows": {
+    "total": 590540,
+    "train": 413378,
+    "validation": 88581,
+    "test": 88581
+  },
+  "feature_count": 11,
+  "features": [
+    "TransactionAmt",
+    "tx_hour",
+    "tx_day_of_week",
+    "amt_log1p",
+    "missing_count",
+    "ProductCD",
+    "card4",
+    "card6",
+    "P_emaildomain",
+    "R_emaildomain",
+    "DeviceType"
+  ]
+}
